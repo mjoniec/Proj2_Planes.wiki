@@ -1,4 +1,4 @@
-#Architecture Decision Record
+Architecture Decision Record
 
 1. Single mqtt project - string is not versioned to one with trim and not - (fix this argument??). No need for nuget for now - not used in any other solution. 
 
