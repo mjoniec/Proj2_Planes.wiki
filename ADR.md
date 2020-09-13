@@ -2,7 +2,7 @@
 
 1. Single mqtt project - string is not versioned to one with trim and not - (fix this argument??). No need for nuget for now - not used in any other solution. 
 
-1. After update do 3.0 multiple changes in code were mandatory to match new mqtt nuget. No new features came out of this work. (screenshot in attachments, add it here or to wiki folder in repo).
+1. After update do 3.0 multiple changes in code were mandatory to match new mqtt nuget. No new features came out of this work. 
 
 1. why in airport and plane mqtt client has a singleton lifetime?
 
